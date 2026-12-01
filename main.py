@@ -1,0 +1,1 @@
+print("primeira vez fazendo sozinho um ambiente virtual conectado a um repositório github")
